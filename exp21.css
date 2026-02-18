@@ -1,0 +1,86 @@
+body {
+  margin:0;
+  font-family:'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#6a11cb,#2575fc);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  color:white;
+}
+
+.uploader-container {
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #ff6a95, 0 0 20px #00fff0;
+}
+
+.drop-area {
+  border: 2px dashed rgba(255,255,255,0.6);
+  border-radius: 20px;
+  padding: 40px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  background: rgba(255,255,255,0.05);
+}
+
+.drop-area.hover {
+  background: rgba(255,255,255,0.15);
+  box-shadow: 0 0 20px #ff6a95, 0 0 40px #00fff0;
+}
+
+.drop-area p {
+  font-size: 1.1em;
+}
+
+.file-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.1);
+  padding: 10px 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.file-item img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.file-item span {
+  flex: 1;
+  margin-left: 10px;
+  text-align: left;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.remove-btn {
+  background: #ff4d4d;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  color:white;
+}
+
+.remove-btn:hover {
+  background: #ff6666;
+}
